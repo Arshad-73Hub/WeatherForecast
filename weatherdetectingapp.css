@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.a1{
+    height:100vh;
+    width:100vw;
+    display:flex;
+    justify-content: center;
+    background:linear-gradient(to right, rgb(27, 97, 189)50%,rgb(4, 52, 114));
+    color:white;
+}
+.c1{
+    height:600px;
+    width:450px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 25px;
+}
+.a2{
+    margin:20px 10px;
+}
+.a3{
+    width:430px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.a4{
+    cursor: pointer;
+    margin:20px 20px;
+    padding:3px;
+}
+.active{
+    background-color: rgb(175, 175, 175);
+    border:1px solid rgb(175, 175, 175);
+    border-radius: 2px;
+    cursor: pointer;
+}
+.s1{
+    margin:20px 20px;
+    padding:3px;
+    cursor: pointer;
+}
+.a5 p{
+    margin:10px;
+}
+.a8{
+    display: flex;
+    column-gap: 20px;
+}
+.a9{
+    height:90px ;
+    width:130px;
+    display:flex;
+    background-color:  rgb(175, 175, 175);
+    flex-direction: column;
+    align-items: center;
+    row-gap: 5px;
+    border:1px solid  rgb(175, 175, 175);
+    padding:10px;
+    border-radius:2px;
+}
+.a10{
+    height:90px ;
+    width:130px;
+    display:flex;
+    background-color:  rgb(175, 175, 175);
+    flex-direction: column;
+    align-items: center;
+    row-gap: 5px;
+    border:1px solid  rgb(175, 175, 175);
+    padding:10px;
+    border-radius:2px;
+}
+.a11{
+    height:90px ;
+    width:130px;
+    display:flex;
+    background-color:  rgb(175, 175, 175);
+    flex-direction: column;
+    align-items: center;
+    row-gap: 5px;
+    border:1px solid  rgb(175, 175, 175);
+    padding:10px;
+    border-radius:2px;
+}
+.b2 i{
+   font-size: 35px;
+}
+.a9 i{
+    color:rgb(27, 97, 189);
+    font-size: 25px;
+}
+.a10 img{
+    height:30px;
+    width:30px;
+}
+.m1{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position:relative;
+    top:50px;
+    row-gap:20px;
+}
+.a11 i{
+    color:rgb(27, 97, 189);
+    font-size: 27px;
+}
+.s1{
+    cursor: pointer;
+}
+.q2 {
+    height:60px;
+    width:60px;
+    position:absolute;
+    top:10%;
+    left:45%;
+    scale:0;
+}
+.q3{
+    width:270px;
+    height:30px;
+    border:1px solid white;
+    border-radius: 6px;
+    padding:3px 15px;
+}
+.m2 button{
+    height:30px;
+    width:30px;
+    border-radius: 50%;
+    border:1px solid white;
+}
+.m2{
+    position:absolute;
+    top:23%;
+    left:40%;
+    scale:0;
+}
+.h12{
+    cursor: pointer;
+}
